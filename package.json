@@ -1,0 +1,28 @@
+{
+  "name": "keygrove",
+  "productName": "Keygrove",
+  "version": "2.2.0",
+  "description": "A typing school for the Lightning keyboard layouts, with C++, Arduino and Fusion courses",
+  "author": "De Wet Luus",
+  "license": "MIT",
+  "private": true,
+  "repository": { "type": "git", "url": "https://github.com/Thelaw247/keygrove.git" },
+  "main": "desktop/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "test:bridge": "python -m unittest discover -s tests -p \"test_*.py\"",
+    "build": "electron-builder --win nsis --publish never"
+  },
+  "dependencies": { "uiohook-napi": "^1.5.5" },
+  "devDependencies": { "electron": "^45.8.3", "electron-builder": "^26.18.0" },
+  "build": {
+    "appId": "ca.dewetluus.keygrove",
+    "npmRebuild": false,
+    "files": ["desktop/**/*", "site/**/*", "package.json"],
+    "asarUnpack": ["node_modules/uiohook-napi/**/*"],
+    "extraResources": [{ "from": "addin", "to": "addin", "filter": ["**/*.py", "**/*.manifest"] }],
+    "win": { "icon": "desktop/icon.ico", "target": "nsis" },
+    "nsis": { "oneClick": true, "perMachine": false, "artifactName": "Keygrove-Setup-${version}.${ext}" }
+  }
+}

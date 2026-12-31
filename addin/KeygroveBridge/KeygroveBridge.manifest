@@ -1,0 +1,11 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "addin",
+  "id": "c0e1a8f2-5b0d-4c1e-9d6a-6b7f3e2a9c41",
+  "author": "De Wet Luus",
+  "description": {"": "Keygrove Bridge: lets the Keygrove app see which commands you run and check your model, so Fusion lessons grade themselves."},
+  "version": "1.1.0",
+  "runOnStartup": true,
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

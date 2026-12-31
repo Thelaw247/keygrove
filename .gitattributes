@@ -1,0 +1,9 @@
+* text=auto
+*.klc -text
+*.ahk -text
+*.woff2 binary
+*.ico binary
+*.png binary
+site/jscpp.js linguist-vendored
+site/data.js linguist-generated
+site/codelines.js linguist-generated
